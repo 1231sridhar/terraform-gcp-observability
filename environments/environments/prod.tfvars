@@ -1,0 +1,7 @@
+project_id  = "my-gcp-project-prod"
+region      = "us-central1"
+environment = "prod"
+network     = "vpc-observability-prod"
+subnetwork  = "subnet-otel-us-central1"
+bq_location = "US"
+kms_key_id  = "projects/my-gcp-project-prod/locations/us-central1/keyRings/telemetry/cryptoKeys/otel-key"
